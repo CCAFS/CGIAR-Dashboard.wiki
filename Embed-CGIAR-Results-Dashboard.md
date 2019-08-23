@@ -4,7 +4,9 @@ Create a `div` element of the dashboard where you’d like to embed
 <div id="dashboard-embed"></div>
 ```
 
-To initialize, include the following script before closing the `</body>` tag. The `BASE_URL` of testing environment is `http://52.45.180.6/resultsDashboardDev/public`
+To initialize, include the following script at the end of the `body`. 
+The `BASE_URL` for the testing environment is `http://52.45.180.6/resultsDashboardDev/public`
+
 ```html
 <script src="{{ BASE_URL }}/widget/main.js" charset="utf-8"></script>
 <script type="text/javascript">
