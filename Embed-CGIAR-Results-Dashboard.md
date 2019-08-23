@@ -1,25 +1,42 @@
-## Setup
-Create a new element of the dashboard where you’d like to embed in the `<body>`.
+# Setup
+Create a `div` element of the dashboard where you’d like to embed
 ```html
 <div id="dashboard-embed"></div>
 ```
 
-Before close the `</body>` include the following script
+To initialize, include the following script before closing the `</body>` tag
 ```html
-<!-- CGIAR Results Dasboard Widget Script -->
 <script src="{{ BASE_URL }}/widget/main.js" charset="utf-8"></script>
 <script type="text/javascript">
-  // Init Widget
-  resultsDashboardWidget.init({
-    el: 'dashboard-embed'
-  });
+  var widget = new ResultsDasboardWidget('dashboard-embed');
 </script>
 ```
-## Options
+# Options
+It can be initialised with options.
 
-| Parameter     | Default Value |
-| ------------- |:-------------:|
-| currentSection      | '' |
-| displayNav      | false |
+```javascript
+var widget = new ResultsDasboardWidget('dashboard-embed', {
+  currentSection: 'publications', // Default ''
+  displayNav: true // Default False
+});
+```
 
-## Methods
+# Methods
+
+**getSections** Get CGIAR Results Dashboard available sections
+```javascript
+widget.getSections();
+```
+_Output example:_  `["home","innovations","partnerships","capDev","publications","policies","altmetrics"]`
+
+
+**changeSection {String}** Change CGIAR Dashboard section
+```javascript
+widget.changeSection('publications');
+```
+
+
+**displayNav {Boolean}** Display horizontal navigation main menu
+```javascript
+widget.displayNav(true);
+````
