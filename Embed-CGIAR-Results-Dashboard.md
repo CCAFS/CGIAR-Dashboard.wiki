@@ -10,14 +10,14 @@ The `BASE_URL` for the testing environment is `http://52.45.180.6/resultsDashboa
 ```html
 <script src="{{ BASE_URL }}/widget/main.js" charset="utf-8"></script>
 <script type="text/javascript">
-  var widget = new ResultsDasboardWidget('dashboard-embed');
+  var widget = new ResultsDashboardWidget('dashboard-embed');
 </script>
 ```
 # Options
 It can be initialised with the following options.
 
 ```javascript
-var widget = new ResultsDasboardWidget('dashboard-embed', {
+var widget = new ResultsDashboardWidget('dashboard-embed', {
   currentSection: 'publications', // Default ''
   displayNav: true // Default false
 });
