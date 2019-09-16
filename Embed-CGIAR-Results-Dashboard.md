@@ -5,7 +5,7 @@ Create a `div` element of the dashboard where you’d like to embed
 ```
 
 To initialize, include the following script at the end of the `body`. 
-The `BASE_URL` for the testing environment is `http://52.45.180.6/resultsDashboardDev/public`
+The `BASE_URL` for the testing environment is `https://test.results.cgiar.org`
 
 ```html
 <script src="{{ BASE_URL }}/widget/main.js" charset="utf-8"></script>
