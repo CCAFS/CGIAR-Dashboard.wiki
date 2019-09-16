@@ -19,7 +19,7 @@ It can be initialised with the following options.
 ```javascript
 var widget = new ResultsDashboardWidget('dashboard-embed', {
   currentSection: 'publications', // Default ''
-  displayNav: true // Default false
+  displayNav: true // Default true
 });
 ```
 
@@ -38,7 +38,7 @@ widget.changeSection('publications');
 ```
 
 
-**displayNav {Boolean}** Display horizontal navigation main menu
+**displayNav {Boolean}** Display side navigation menu
 ```javascript
 widget.displayNav(true);
 ````
