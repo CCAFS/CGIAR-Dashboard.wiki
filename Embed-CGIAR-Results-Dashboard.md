@@ -19,7 +19,8 @@ It can be initialised with the following options.
 ```javascript
 var widget = new ResultsDashboardWidget('dashboard-embed', {
   currentSection: 'publications', // Default ''
-  displayNav: true // Default true
+  displayNav: true, // Default true
+  yearSelected: 2019 // Default ''
 });
 ```
 
@@ -41,4 +42,10 @@ widget.changeSection('publications');
 **displayNav {Boolean}** Display side navigation menu
 ```javascript
 widget.displayNav(true);
+````
+
+
+**setFilterYear {Number}** Set filter year
+```javascript
+widget.setFilterYear(2019);
 ````
