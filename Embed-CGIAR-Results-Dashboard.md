@@ -20,7 +20,7 @@ It can be initialised with the following options.
 var widget = new ResultsDashboardWidget('dashboard-embed', {
   currentSection: 'publications', // Default ''
   displayNav: true, // Default true
-  yearSelected: 2019 // Default ''
+  yearSelected: 2019 // Default '' meaning => 'All Years'
 });
 ```
 
